@@ -102,7 +102,7 @@ export async function buildArmFixture(directory, commands) {
     path,
   ];
   const version = await commands.exec(compiler, ["--version"], {
-    timeout: 10000,
+    timeout: 30000,
   });
   await commands.exec(compiler, args, { timeout: 60000 });
   const bytes = await readFile(path);
